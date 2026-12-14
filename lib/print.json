@@ -1,0 +1,42 @@
+{
+  "namaBerkas": "Portofolio-Nur-Zakiah-Sujana",
+  "namaBaris": [
+    "Nur Zakiah",
+    "Sujana"
+  ],
+  "gelar": "S.Kep., Ns.",
+  "namaLengkap": "Ns. Nur Zakiah Sujana, S.Kep",
+  "tahun": "2026",
+  "email": "zakiahhhmnyg@gmail.com",
+  "telepon": "+62 822-5346-9378",
+  "linkedin": "linkedin.com/in/nur-zakiah-sujana-b47908249",
+  "kota": "Makassar",
+  "angka": {
+    "ipk": "3.97",
+    "medal": "3.78",
+    "org": "9",
+    "toefl": "7"
+  },
+  "pendidikan": 2,
+  "praktik": [
+    2,
+    1,
+    3,
+    2,
+    2,
+    2,
+    1,
+    0,
+    1
+  ],
+  "sertifikat": 7,
+  "kemampuanPersonal": 6,
+  "bidangPraktik": 3,
+  "sertifikatBergambar": [
+    1,
+    2,
+    4,
+    6,
+    7
+  ]
+}
