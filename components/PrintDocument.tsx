@@ -10,13 +10,13 @@ import cfg from '@/lib/print.json'
  * 9 halaman A4 lanskap: gelap, hijau, dan terang bergantian; huruf Oswald raksasa; motif gelombang.
  * Teks dari kamus yang sama dengan situs; nama, kontak, angka, dan jumlah foto dari lib/print.json.
  */
-const INK = '#2a3a30'
-const PAPER = '#f8f6f1'
-const EM = '#85ab90'
-const EMB = '#a3c4ac'
-const EMD = '#668b72'
-const EMX = '#3a4e42'
-const G = '#668b72'
+const INK = '#4a2f37'
+const PAPER = '#fcf7f6'
+const EM = '#cf8296'
+const EMB = '#e39fb0'
+const EMD = '#b0647a'
+const EMX = '#5f3844'
+const G = '#b0647a'
 const MUTED = '#5c5c5c'
 const OSW = 'var(--font-oswald), Impact, sans-serif'
 const GREEN_BG = `linear-gradient(160deg, ${EMD} 0%, ${EMX} 100%)`
@@ -42,8 +42,8 @@ type Tone = 'paper' | 'dark' | 'green'
 
 function Page({ n, tone, foot, children }: { n: number; tone: Tone; foot?: string; children: ReactNode }) {
   const bg = tone === 'paper' ? PAPER : tone === 'dark' ? INK : GREEN_BG
-  const waves = tone === 'paper' ? { c: INK, o: 0.06 } : tone === 'dark' ? { c: EM, o: 0.16 } : { c: '#bfd5c0', o: 0.14 }
-  const footer = foot ?? (tone === 'paper' ? MUTED : tone === 'dark' ? '#8a8a8a' : '#bfd5c0')
+  const waves = tone === 'paper' ? { c: INK, o: 0.06 } : tone === 'dark' ? { c: EM, o: 0.16 } : { c: '#edbac7', o: 0.14 }
+  const footer = foot ?? (tone === 'paper' ? MUTED : tone === 'dark' ? '#8a8a8a' : '#edbac7')
   return (
     <section className="pd-page" style={{ background: bg, color: tone === 'paper' ? INK : '#fff' }}>
       <div className="pd-body">
@@ -106,7 +106,7 @@ function Head({ label, title, sub, tone }: { label: string; title: string; sub?:
         <Label c={tone === 'paper' ? G : EMB}>{label}</Label>
         <Title>{title}</Title>
       </div>
-      {sub ? <p style={{ fontSize: '9pt', lineHeight: 1.5, maxWidth: '105mm', textAlign: 'right', color: tone === 'paper' ? '#444' : '#e9f0e6', marginBottom: 2 }}>{sub}</p> : null}
+      {sub ? <p style={{ fontSize: '9pt', lineHeight: 1.5, maxWidth: '105mm', textAlign: 'right', color: tone === 'paper' ? '#444' : '#fbeaee', marginBottom: 2 }}>{sub}</p> : null}
     </div>
   )
 }
@@ -136,7 +136,7 @@ export default function PrintDocument() {
     <div className="print-doc">
       {/* 1. Sampul */}
       <Page n={1} tone="dark">
-        <div style={{ position: 'absolute', left: '50%', bottom: '-30mm', width: '170mm', height: '170mm', transform: 'translateX(-50%)', borderRadius: '50%', background: 'radial-gradient(circle, rgba(133,171,144,.62) 0%, rgba(133,171,144,.18) 48%, rgba(133,171,144,0) 70%)' }} />
+        <div style={{ position: 'absolute', left: '50%', bottom: '-30mm', width: '170mm', height: '170mm', transform: 'translateX(-50%)', borderRadius: '50%', background: 'radial-gradient(circle, rgba(207,130,150,.62) 0%, rgba(207,130,150,.18) 48%, rgba(207,130,150,0) 70%)' }} />
         <div style={{ position: 'relative', height: '100%' }}>
           <p style={{ position: 'absolute', top: 0, left: 0, fontSize: 8, letterSpacing: '0.3em', fontWeight: 700, color: EMB }}>{t('hero.based1')} · {t('hero.based2')}</p>
           <p style={{ position: 'absolute', top: 0, right: 0, fontSize: 8, letterSpacing: '0.3em', fontWeight: 700, color: '#bdbdbd' }}>{cfg.tahun}</p>
@@ -291,6 +291,10 @@ export default function PrintDocument() {
                 <p style={{ fontSize: '8.6pt', fontWeight: 700, color: MUTED, marginTop: 3 }}>{t(`award.${i}.issuer`)}</p>
               </div>
             ))}
+            <figure style={{ display: 'flex', gap: '5mm', alignItems: 'center' }}>
+              <Photo src="/galeri/pelatihan.jpg" w="44mm" h="33mm" style={{ borderRadius: '4mm' }} />
+              <figcaption style={{ fontSize: '9pt', fontWeight: 700, color: G }}>{t('awards.photo')}</figcaption>
+            </figure>
           </div>
         </div>
       </Page>
@@ -301,7 +305,7 @@ export default function PrintDocument() {
           <div style={{ background: INK, color: '#fff', borderRadius: '6mm', padding: '9mm' }}>
             <Label c={EMB}>{t('skills.label')}</Label>
             <Title>{t('skills.title')}</Title>
-            <p style={{ fontSize: '12.5pt', lineHeight: 1.5, marginTop: 10, fontWeight: 600, color: '#f8f6f1' }}>{t('skills.desc')}</p>
+            <p style={{ fontSize: '12.5pt', lineHeight: 1.5, marginTop: 10, fontWeight: 600, color: '#fcf7f6' }}>{t('skills.desc')}</p>
             {list(2).map((i) => (
               <div key={i} style={{ marginTop: '13mm' }}>
                 <p style={{ fontSize: 8.2, letterSpacing: '0.18em', fontWeight: 800, color: EMB }}>{t(`skills.card${i}.tag`)}</p>
@@ -339,7 +343,7 @@ export default function PrintDocument() {
 
       {/* 9. Kontak */}
       <Page n={9} tone="dark">
-        <div style={{ position: 'absolute', right: '-10mm', bottom: '-34mm', width: '150mm', height: '150mm', borderRadius: '50%', background: 'radial-gradient(circle, rgba(133,171,144,.6) 0%, rgba(133,171,144,.16) 50%, rgba(133,171,144,0) 70%)' }} />
+        <div style={{ position: 'absolute', right: '-10mm', bottom: '-34mm', width: '150mm', height: '150mm', borderRadius: '50%', background: 'radial-gradient(circle, rgba(207,130,150,.6) 0%, rgba(207,130,150,.16) 50%, rgba(207,130,150,0) 70%)' }} />
         <div style={{ position: 'relative', height: '100%' }}>
           <Label c={EMB}>{t('contact.label')}</Label>
           <div style={{ width: '236mm', marginTop: 6 }}><Giant text={t('contact.title').toUpperCase()} id="gct" em={165} fade={1} /></div>

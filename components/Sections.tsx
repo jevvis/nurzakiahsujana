@@ -81,15 +81,15 @@ export function EhrSimrsLogo({ className = 'w-7 h-7' }: { className?: string }) 
         <linearGradient id="ehr-screen" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#0284C7" />
           <stop offset="50%" stopColor="#0D9488" />
-          <stop offset="100%" stopColor="#668b72" />
+          <stop offset="100%" stopColor="#b0647a" />
         </linearGradient>
       </defs>
       <rect x="2" y="3" width="28" height="26" rx="5" fill="url(#ehr-screen)" />
       <rect x="4.5" y="5.5" width="23" height="21" rx="3.5" fill="#0f172a" fillOpacity="0.88" />
-      <circle cx="8" cy="9.5" r="2.8" fill="#85ab90" />
+      <circle cx="8" cy="9.5" r="2.8" fill="#cf8296" />
       <path d="M8 8.2v2.6M6.7 9.5h2.6" stroke="#ffffff" strokeWidth="1" strokeLinecap="round" />
       <rect x="12" y="8.5" width="9" height="1.8" rx="0.9" fill="#38BDF8" fillOpacity="0.8" />
-      <circle cx="24.5" cy="9.5" r="1.2" fill="#a3c4ac" />
+      <circle cx="24.5" cy="9.5" r="1.2" fill="#e39fb0" />
       <path
         d="M5.5 16.5H9.5L11 13.5L13.5 20L15.5 15L17 17.5L18.5 16.5H26.5"
         stroke="#38BDF8"
@@ -99,8 +99,8 @@ export function EhrSimrsLogo({ className = 'w-7 h-7' }: { className?: string }) 
       />
       <rect x="7" y="21" width="7" height="1.5" rx="0.75" fill="#94A3B8" />
       <rect x="7" y="23.5" width="11" height="1.5" rx="0.75" fill="#64748B" />
-      <rect x="20.5" y="20.5" width="5" height="4.5" rx="1.5" fill="#85ab90" fillOpacity="0.3" stroke="#85ab90" strokeWidth="0.8" />
-      <path d="M21.8 22.8l1 1 2-2" stroke="#a3c4ac" strokeWidth="0.9" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="20.5" y="20.5" width="5" height="4.5" rx="1.5" fill="#cf8296" fillOpacity="0.3" stroke="#cf8296" strokeWidth="0.8" />
+      <path d="M21.8 22.8l1 1 2-2" stroke="#e39fb0" strokeWidth="0.9" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   )
 }
@@ -173,7 +173,7 @@ export function PpcLogo({ className = 'w-7 h-7' }: { className?: string }) {
       <rect x="15" y="4.5" width="7" height="3" rx="1.5" fill="#075985" />
       <rect x="14" y="9.8" width="5.5" height="2" rx="1" fill="#0284C7" />
       <rect x="16.5" y="13.2" width="6.5" height="2" rx="1" fill="#38BDF8" />
-      <rect x="14" y="16.6" width="8" height="2" rx="1" fill="#85ab90" />
+      <rect x="14" y="16.6" width="8" height="2" rx="1" fill="#cf8296" />
       <rect x="5.5" y="22.2" width="13" height="4.5" rx="1.5" fill="#ffffff" />
       <text x="12" y="25.6" fill="#075985" fontSize="3.2" fontWeight="900" textAnchor="middle" fontFamily="system-ui, -apple-system, sans-serif">
         PPC
@@ -214,8 +214,8 @@ export function LeanLogo({ className = 'w-7 h-7' }: { className?: string }) {
     <svg className={className} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id="lean-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#85ab90" />
-          <stop offset="100%" stopColor="#668b72" />
+          <stop offset="0%" stopColor="#cf8296" />
+          <stop offset="100%" stopColor="#b0647a" />
         </linearGradient>
       </defs>
       <rect x="2" y="2" width="28" height="28" rx="6" fill="url(#lean-grad)" />
@@ -230,7 +230,7 @@ export function LeanLogo({ className = 'w-7 h-7' }: { className?: string }) {
       />
       <circle cx="16" cy="14.5" r="2.2" fill="#FBBF24" />
       <rect x="8" y="22.2" width="16" height="4.5" rx="1.5" fill="#ffffff" />
-      <text x="16" y="25.6" fill="#668b72" fontSize="3" fontWeight="900" textAnchor="middle" fontFamily="system-ui, -apple-system, sans-serif">
+      <text x="16" y="25.6" fill="#b0647a" fontSize="3" fontWeight="900" textAnchor="middle" fontFamily="system-ui, -apple-system, sans-serif">
         LEAN
       </text>
     </svg>
@@ -357,7 +357,7 @@ export function PioLogo({ className = 'w-7 h-7' }: { className?: string }) {
 export function PtoLogo({ className = 'w-7 h-7' }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="28" height="28" rx="6" fill="#85ab90" />
+      <rect x="2" y="2" width="28" height="28" rx="6" fill="#cf8296" />
       <text x="16" y="20.5" fill="#ffffff" fontSize="8" fontWeight="900" textAnchor="middle" fontFamily="system-ui, -apple-system, sans-serif">
         PTO
       </text>
@@ -401,7 +401,7 @@ export function IpcLogo({ className = 'w-7 h-7' }: { className?: string }) {
 export function MesoLogo({ className = 'w-7 h-7' }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="28" height="28" rx="6" fill="#85ab90" />
+      <rect x="2" y="2" width="28" height="28" rx="6" fill="#cf8296" />
       <text x="16" y="20" fill="#ffffff" fontSize="7" fontWeight="900" textAnchor="middle" fontFamily="system-ui, -apple-system, sans-serif">
         MESO
       </text>
@@ -603,7 +603,7 @@ export function AboutSection() {
           <line x1="6" y1="20" x2="6" y2="14" />
         </svg>
       ),
-      glow: 'rgba(133, 171, 144, 0.28)',
+      glow: 'rgba(207, 130, 150, 0.28)',
     },
     {
       id: '02',
@@ -1162,7 +1162,7 @@ export function AwardsSection() {
   const certificationsList = [
     { id: 1, image: '/galeri/cert-1.jpg' as string | undefined, file: undefined as string | undefined },
     { id: 2, image: '/galeri/cert-2.jpg' as string | undefined, file: undefined as string | undefined },
-    { id: 3, image: undefined as string | undefined, file: undefined as string | undefined },
+    { id: 3, image: '/galeri/cert-3.jpg' as string | undefined, file: undefined as string | undefined },
     { id: 4, image: '/galeri/cert-4.jpg' as string | undefined, file: undefined as string | undefined },
     { id: 5, image: undefined as string | undefined, file: undefined as string | undefined },
     { id: 6, image: '/galeri/cert-6.jpg' as string | undefined, file: undefined as string | undefined },
@@ -1290,6 +1290,11 @@ export function AwardsSection() {
             </a>
           )}
         </div>
+
+        <figure className="mt-14 max-w-md mx-auto">
+          <img src="/galeri/pelatihan.jpg" alt={t('awards.photo')} className="w-full rounded-3xl border border-[var(--card-border)]" />
+          <figcaption className="mt-3 text-center text-sm font-semibold text-[var(--muted)]">{t('awards.photo')}</figcaption>
+        </figure>
       </div>
     </section>
   )

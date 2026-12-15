@@ -95,7 +95,7 @@ export default function Hero() {
               isHovered ? 'opacity-90 scale-110' : 'opacity-0 scale-90'
             }`}
             style={{
-              background: `radial-gradient(circle at ${mousePos.x}% ${mousePos.y}%, rgba(133, 171, 144, 0.4), rgba(14, 165, 233, 0.25) 45%, transparent 70%)`,
+              background: `radial-gradient(circle at ${mousePos.x}% ${mousePos.y}%, rgba(207, 130, 150, 0.4), rgba(14, 165, 233, 0.25) 45%, transparent 70%)`,
             }}
           />
 
@@ -113,7 +113,7 @@ export default function Hero() {
             }}
           >
             <div className="flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-black/75 dark:bg-zinc-900/85 backdrop-blur-xl border border-white/20 text-white shadow-2xl">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 shrink-0 shadow-[0_0_8px_#a3c4ac]" />
+              <span className="w-2 h-2 rounded-full bg-emerald-400 shrink-0 shadow-[0_0_8px_#e39fb0]" />
               <div className="text-left font-sans">
                 <p className="text-xs sm:text-sm font-bold tracking-wide text-white whitespace-nowrap">
                   {t('hero.badge.major')}
@@ -166,7 +166,7 @@ export default function Hero() {
               }`}
               style={{
                 filter: isHovered
-                  ? 'drop-shadow(0 20px 45px rgba(133, 171, 144, 0.3)) drop-shadow(0 12px 30px rgba(0, 0, 0, 0.35))'
+                  ? 'drop-shadow(0 20px 45px rgba(207, 130, 150, 0.3)) drop-shadow(0 12px 30px rgba(0, 0, 0, 0.35))'
                   : 'drop-shadow(0 12px 30px rgba(0, 0, 0, 0.08))',
               }}
             />
